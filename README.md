@@ -8,44 +8,13 @@ Sistem pelaporan sampah liar berbasis web menggunakan PHP & MySQL.
 
 ### Halaman Utama (Warga)
 
-> _Screenshot halaman utama — ganti baris ini dengan:_
-> `![Halaman Utama](screenshots/halaman-utama.png)`
-
----
-
-### Form Laporan
-
-> _Screenshot form laporan — ganti baris ini dengan:_
-> `![Form Laporan](screenshots/form-laporan.png)`
-
----
-
-### Cek Status Laporan
-
-> _Screenshot halaman cek status — ganti baris ini dengan:_
-> `![Cek Status](screenshots/cek-status.png)`
+![Halaman Utama](tampilan/landing%20page.png)
 
 ---
 
 ### Dashboard Admin
 
-> _Screenshot dashboard admin — ganti baris ini dengan:_
-> `![Dashboard Admin](screenshots/dashboard-admin.png)`
-
----
-
-### Modal Detail Laporan
-
-> _Screenshot modal detail — ganti baris ini dengan:_
-> `![Detail Laporan](screenshots/detail-laporan.png)`
-
----
-
-> 💡 **Cara menambahkan screenshot:**
->
-> 1. Buat folder `screenshots/` di root project
-> 2. Simpan foto dengan nama sesuai di atas
-> 3. Ganti baris _italic_ dengan sintaks `![Alt](screenshots/nama-file.png)`
+![Dashboard Admin](tampilan/dashboard.png)
 
 ---
 
